@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Software Engineer | Java Developer | Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=B.E.+Information+Technology+%7C+Final+Year;Java+%7C+DSA+%7C+Web+Development;Building+AI-powered+%26+Full+Stack+Projects;Always+learning%2C+always+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=B.E.+Information+Technology;Java+%7C+DSA+%7C+Web+Development;Building+AI-powered+%26+Full+Stack+Projects;Always+learning%2C+always+building." alt="Typing SVG" />
 </p>
 
 ---
